@@ -26,7 +26,7 @@ def main() -> None:
     assert written == LINE, "written entry does not match LINE"
 
     print(LINE)
-    print(f"chars={len(LINE)}/100 words={len(words)} output={output_path}")
+    print(f"self-check ok: chars={len(LINE)}/100 words={len(words)} output={output_path}")
 
 
 if __name__ == "__main__":
